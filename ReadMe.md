@@ -1,4 +1,4 @@
-# 💫 About Me:
+# MY PROFILE :
 💻 B.Tech CSE Student | Aspiring Software Engineer  <br>🚀 Learning Java | DSA | Python | Machine Learning  <br>🎯 Passionate about Coding, Problem Solving & Technology  <br>🌱 Building skills one commit at a time!
 
 
